@@ -24,3 +24,6 @@ class PerishableProductProperties extends ProductProperties {
          console.log(`Product: ${this.name}, Price: $${this.price}, Quantity: ${this.quantity}, Expiration Date: ${this.expirationDate}`);
     }
 }    
+
+let firstProduct = new PerishableProductProperties('Juice', '$1.99', '10', '2026-10-17');
+firstProduct.toString();
