@@ -62,3 +62,4 @@ let product4 = new PerishableProductProperties ("Apple", 1, 100, 20260110);
 let product5 = new PerishableProductProperties("Milk", 4, 15, 20260110);
 
 inventory.getInventoryValue();
+inventory.applyDiscount(inventory, 0.15);
