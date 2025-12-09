@@ -60,3 +60,5 @@ let product2 = new ProductProperties("Iced Coffee", 8, 30);
 let product3 = new ProductProperties("Soup", 3, 20);
 let product4 = new PerishableProductProperties ("Apple", 1, 100, 20260110);
 let product5 = new PerishableProductProperties("Milk", 4, 15, 20260110);
+
+inventory.getInventoryValue();
