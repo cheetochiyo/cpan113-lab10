@@ -45,4 +45,7 @@ class Store {
     addProduct(product) {
         inventory.push();
     }
+
+    getInventoryValue() {
+    }
 }    
