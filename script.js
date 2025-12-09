@@ -48,4 +48,9 @@ class Store {
 
     getInventoryValue() {
     }
+
+    findProductByName(name) {
+        let findProduct = inventory.find();
+        console.log(findProduct);
+    }
 }    
