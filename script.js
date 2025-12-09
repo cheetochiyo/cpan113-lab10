@@ -36,3 +36,9 @@ firstProduct.toString();
 
 let secondProduct = new PerishableProductProperties('Tea', '$4.99', '3', '2027-12-30');
 secondProduct.toString();
+
+class Store {
+    constructor() {
+        let inventory = [product1, product2, product3, product4, product5];
+    }
+}    
