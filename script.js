@@ -41,4 +41,8 @@ class Store {
     constructor() {
         let inventory = [product1, product2, product3, product4, product5];
     }
+
+    addProduct(product) {
+        inventory.push();
+    }
 }    
