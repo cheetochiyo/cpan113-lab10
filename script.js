@@ -9,4 +9,7 @@ class ProductProperties {
         return this.price * this.quantity; //used .this to access object properties
     }
 
+    toString() {
+        console.log(`Product: ${this.name}, Price: $${this.price}, Quantity: ${this.quantity}`);
+    }
 }    
