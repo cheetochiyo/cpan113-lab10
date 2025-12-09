@@ -54,3 +54,5 @@ class Store {
         console.log(findProduct);
     }
 }    
+
+let product1 = new ProductProperties("Beef", 15, 10);
