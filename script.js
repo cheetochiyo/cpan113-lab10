@@ -27,3 +27,6 @@ class PerishableProductProperties extends ProductProperties {
 
 let firstProduct = new PerishableProductProperties('Juice', '$1.99', '10', '2026-10-17');
 firstProduct.toString();
+
+let secondProduct = new PerishableProductProperties('Tea', '$4.99', '3', '2027-12-30');
+secondProduct.toString();
