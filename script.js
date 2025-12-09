@@ -57,3 +57,4 @@ class Store {
 
 let product1 = new ProductProperties("Beef", 15, 10);
 let product2 = new ProductProperties("Iced Coffee", 8, 30);
+let product3 = new ProductProperties("Soup", 3, 20);
